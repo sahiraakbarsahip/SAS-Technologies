@@ -1,0 +1,21 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# IDEs and editors
+.idea/
+.vscode/
+
+# Local database/state
+local_db.json
+
+# Java / Maven build outputs and binaries
+backend/target/
+backend/apache-maven-3.9.6/
+backend/maven.zip
+

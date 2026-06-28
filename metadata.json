@@ -1,0 +1,6 @@
+{
+  "name": "SAS Technologies Training Portal",
+  "description": "A full-stack training and placement portal with role-based dashboard control for students, trainers, and admins, featuring real-time backend data synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
